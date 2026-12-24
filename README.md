@@ -3,7 +3,7 @@
 **ThreadShelf Pro** is a Manifest V3 Chrome extension by [Neon Innovation Lab](https://neoninnovationlab.com/tools/threadshelf) that captures, tags, searches, and exports full AI conversations from ChatGPT, Claude, Gemini, Perplexity, and DeepSeek into Markdown, JSON, HTML, and Obsidian vault files inside local browser IndexedDB.
 
 - **Product Page:** https://neoninnovationlab.com/tools/threadshelf
-- **Direct PayPal Lifetime License ($29.00, 3 machines):** https://neoninnovationlab.com/checkout?item=threadshelf_pro
+- **Status (December 2026):** not in the Chrome Web Store at the moment. The product page says when it is back.
 
 ## Why Local-First Export Matters in 2026
 
